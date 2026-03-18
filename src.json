@@ -1,0 +1,130 @@
+[
+  [
+    "",
+    "SP-404MK2",
+    "SP-404A/SX"
+  ],
+  [
+    "Maximum Polyphony",
+    "32 voices",
+    "12 Voices\n(When resampling: 8 voices)"
+  ],
+  [
+    "Recordable Data",
+    "Samples = 2,560(16 samples x 10 banks x 16 projects: stored in internal storage)\nPatterns = 2,560(16 patterns x 10 banks x 16 projects: stored in internal storage)",
+    "Samples: 120(12 samples x 10 banks) (stored on SD card)\nPatterns: 120(12 patterns x 10 banks) (stored on SD card)"
+  ],
+  [
+    "Internal Storage",
+    "Size: 16 GB*Include preload data",
+    "–"
+  ],
+  [
+    "Maximum Sampling Time",
+    "16 minutes(approximately 185 MB per sample)",
+    "180 minutes\n(approximately 2 GB)"
+  ],
+  [
+    "Skip Back Sampling* Time",
+    "Maximum 25 seconds (Always records LINE OUT signal independently of sampling/resample)*Skip Back Sampling is available in version 1.11 or later.",
+    "–"
+  ],
+  [
+    "Internal Data Format",
+    "16-bit linear",
+    "16-bit linear"
+  ],
+  [
+    "Import Format",
+    "WAV, AIFF, MP3*SP-404MK2 App supports WAV, AIFF, MP3, FLAC, M4A",
+    "WAV／AIFF"
+  ],
+  [
+    "Sample Rate",
+    "48 kHz",
+    "44.1 kHz"
+  ],
+  [
+    "Pattern Sequencer",
+    "Resolution : 480 ticks per quarter notePattern length : 1 to 64 barsRecording method : Realtime Loop Recording (with shuffle quantize function)\n--------------Additional features compared to the SP-404SX\n- PATTERN CHAIN- RESAMPLING A PATTERN- PATTERN EDIT (LOOP／DUPILICATE／CROP)- Import SMF (Standard MIDI File) data created in DAWs with SP-404MKⅡ App",
+    "Maximum recordable notes: Approx. 16,000 notesResolution: 96 ticks per quarter notePattern length: 1–99 measuresRecording method: Realtime Loop Recording (with shuffle quantize function)"
+  ],
+  [
+    "Effects",
+    "Multi-effects: 37 types(Up to four effects can be used simultaneously.)\nInput effects: 16 types",
+    "29 types"
+  ],
+  [
+    "Pads",
+    "16 pads + 1 sub pad(Velocity-sensitive pad)",
+    "12 + Sub pad x 1"
+  ],
+  [
+    "Controllers",
+    "Control knob x 3",
+    "Control knob x 3"
+  ],
+  [
+    "Display",
+    "Graphic OLED display",
+    "7 segments, 3 characters (LED)"
+  ],
+  [
+    "Onboard Mic",
+    "–",
+    "Mono x 1"
+  ],
+  [
+    "External Storage",
+    "SD card (sold separately) for backup, restore, import, and export functions (SDHC compatible)",
+    "SD card (SDHC compatible）"
+  ],
+  [
+    "Connection Terminals",
+    "PPHONES jacks: 1/4-inch phone type, Stereo miniature phone typeLINE OUT (L/MONO, R) jacks: 1/4-inch TRS phone type (impedance balanced)LINE IN (L/MONO, R) jacks: 1/4-inch phone typeMIC/GUITAR IN jacks: 1/4-inch TRS phone type (for MIC), 1/4-inch phone type (for GUITAR)MIDI (IN, OUT) jack: Stereo miniature phone typeUSB port: USB Type-CR (Audio, MIDI)DC IN jack",
+    "LINE IN jacks (L, R) (RCA phono type)LINE OUT jacks (L, R) (RCA phono type)PHONES jack (Stereo 1/4-inch phone type)MIC IN jack (1/4-inch phone type)MIDI IN connectorDC IN jackSD card slot"
+  ],
+  [
+    "Power Supply\n(Batteries sold separately)",
+    "AC adaptorUSB bus power supply (USB Type-CR port, 1.5 A or more)Ni-MH batteries (AA, HR6) (sold separately) x 6Alkaline battery (AA, LR6) (sold separately) x 6",
+    "AC Adaptor or Alkaline battery (AA, LR6)/Rechargeable Ni-MH battery (AA, HR6) x 6"
+  ],
+  [
+    "Current Draw",
+    "1,100 mA (AC adaptor)1,500 mA (USB bus power)",
+    "450 mA"
+  ],
+  [
+    "Expected Battery Life Under Continuous Use",
+    "Alkaline battery: Approx. 2.5 hours\nNi-MH battery: Approx. 3.5 hours",
+    "Alkaline battery: Approximately 4 hours\nNi-MH battery: Approximately 5 hours (When using batteries having a capacity of 1,900 mAh.)"
+  ],
+  [
+    "This can vary depending on the specifications of the batteries, capacity of the batteries, and the conditions of use."
+  ],
+  [
+    "External Dimensions",
+    "178 (W) x 276 (D) x 71 (H) mm\n7 (W) x 10-7/8 (D) x 2-13/16 (H) inches",
+    "178 (W) x 257 (D) x 73 (H) mm\n7 (W) x 10-1/8 (D) x 2-7/8 (H) inches"
+  ],
+  [
+    "Weight (excluding AC adaptor)",
+    "1.1 kg\n2 lbs 7 oz",
+    "1.2 kg\n2 lbs 11 oz"
+  ],
+  [
+    "Accessories",
+    "Quick start\"Read Me First\" leafletAC adaptor (PSD series)Warranty card",
+    "SD card (1GB)SP-404SX UTILITY CD-ROMAC Adaptor PSB-1UOwner’s ManualWarranty card"
+  ],
+  [
+    "Options(sold separately)",
+    "BMIDI-5-35、BMIDI-1-35、BMIDI-2-35、BCC-1-3535、BCC-2-3535",
+    "–"
+  ],
+  [
+    "Other features",
+    "USB Audio/MIDI (USB Audio Device Class 2.0 compatible)\nSample Edit(Start/End / Speed / Pitch-Shift / Envelope / Auto-Chop / Auto BPM Detect)\nMUTE GROUP，PAD LINKCHROMATIC，16 VELOCITY",
+    "–"
+  ]
+]
